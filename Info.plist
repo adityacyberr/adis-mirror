@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Adi Mirror</string>
+<key>CFBundleDisplayName</key><string>Adi Mirror</string>
+<key>CFBundleIdentifier</key><string>com.adityacyber.adimirror</string>
+<key>CFBundleExecutable</key><string>AdiMirror</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+<key>CFBundleIconFile</key><string>AppIcon.icns</string>
+<key>LSUIElement</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSCameraReactionEffectsEnabled</key><false/>
+<key>NSCameraReactionEffectGesturesEnabledDefault</key><false/>
+<key>NSCameraUsageDescription</key><string>Adi Mirror uses your camera for the mirror you open and photos you choose to take.</string>
+<key>NSHumanReadableCopyright</key><string>© 2026 Aditya Cyber</string>
+</dict></plist>
