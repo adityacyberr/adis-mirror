@@ -1,4 +1,4 @@
-# Adi Mirror 1.0.0 · build 2
+# Adi’s Mirror 1.0.0 · build 2
 
 Tested December 4, 2026 on a 16 GB MacBook Air M5, model Mac17,3, running macOS 27.2.1. The build used Swift 6.3.3 and the macOS 26.5 SDK. The executable targets ARM64 and has a macOS 14.0 minimum.
 

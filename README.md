@@ -1,26 +1,26 @@
-<img src="Assets/AppIcon.iconset/icon_128x128@2x.png" alt="Adi Mirror camera lens icon" width="88" height="88">
+<img src="Assets/AppIcon.iconset/icon_128x128@2x.png" alt="Adi’s Mirror camera lens icon" width="88" height="88">
 
-# Adi Mirror
+# Adi’s Mirror
 
 **Your reflection, one click away.**
 
-Check your framing before a call, fix the light on your face, or step back from the keyboard and hold up ✌️ to take a photo. Adi Mirror turns the camera on your Apple Silicon Mac into a mirror you can open from the menu bar. Your photos stay on your Mac.
+Click the small camera icon in your Mac’s menu bar to see how you look before a call. Your reflection appears just below the icon. Click away and the camera turns off. To take a hands-free selfie, hold up ✌️ while the mirror is open. Your photos stay on your Mac.
 
 Made by **Aditya Cyber**. [Website](https://adityacyber.in/) · [LinkedIn](https://www.linkedin.com/in/adityacyber/)
 
-[Download for Apple Silicon](https://github.com/adityacyberr/adi-mirror/releases/latest) · [Build from source](#build-and-test) · [MIT license](LICENSE)
+[Download for Apple Silicon](https://github.com/adityacyberr/adis-mirror/releases/latest) · [Build from source](#build-and-test) · [MIT license](LICENSE)
 
 ## Three ways to use it
 
 | When you want to… | Try this |
 | --- | --- |
-| Check how you look just before a meeting | Press **⌥⇧M** for a mirrored preview. Click outside it when you're ready. |
+| Check how you look just before a meeting | Click the camera icon in the menu bar or press **⌥⇧M** for a mirrored preview. Click outside it when you're ready. |
 | Take a photo with both hands away from the keyboard | Step into frame and hold up **✌️**. Lower your hand, change your pose, and repeat. Each gesture saves a separate JPEG. |
 | Find the right camera angle or lighting | Detach **Smart Window**, keep it above your other windows, and use the **sun** button to try the video effects available on your Mac. |
 
 ## Install and open
 
-1. On an Apple Silicon Mac running **macOS 14 or later**, download and unzip **Adi-Mirror-1.0.0-macOS-arm64.zip** from [GitHub Releases](https://github.com/adityacyberr/adi-mirror/releases/latest).
+1. On an Apple Silicon Mac running **macOS 14 or later**, download and unzip **Adi-Mirror-1.0.0-macOS-arm64.zip** from [GitHub Releases](https://github.com/adityacyberr/adis-mirror/releases/latest).
 2. Drag **Adi Mirror.app** into **Applications** and open it. A camera icon appears in the menu bar. If an earlier copy is running, right-click its icon and choose **Quit Adi Mirror** first.
 3. Click the icon or press **⌥⇧M**, then allow camera access when macOS asks. If the permission dialog dismisses the popover, click the icon again.
 4. Hold up **✌️**, press **Space**, or click the shutter. Click the folder button to see the JPEG in Finder.
@@ -38,8 +38,8 @@ In **Smart Window**, drag from the top edge, drag a border to resize, or use the
 | ⌥⇧M | Toggle Quick Mirror from any app |
 | Space | Take one photo in the focused preview |
 | Escape | Close the focused preview |
-| ⌘, | Open settings while Adi Mirror is focused |
-| ⌘⇧M | Open Smart Window while Adi Mirror is focused |
+| ⌘, | Open settings while Adi’s Mirror is focused |
+| ⌘⇧M | Open Smart Window while Adi’s Mirror is focused |
 
 **Settings → General** offers alternate global shortcuts and an Off setting. macOS handles registration. If a combination is unavailable, the app shows the error. The status icon also works independently of the shortcut. Right-click it to reach settings, the snaps folder, Smart Window or Quit.
 
@@ -56,7 +56,7 @@ In **Smart Window**, drag from the top edge, drag a border to resize, or use the
 
 The hands-free shutter is enabled by default in both previews. Hold up your index and middle fingers in a V with the other fingers folded. A held sign saves one photo using your current filter, mirroring, watermark and destination. Lower your hand for about a second and repeat for another. Keep your whole hand in frame. Visibility, motion blur and lighting affect recognition.
 
-Apple Vision checks for hand landmarks on this Mac, up to eight times per second while the mirror is visible. Adi Mirror discards those landmarks after evaluating the pose. **Settings → Snaps → Victory-sign shutter** controls the feature.
+Apple Vision checks for hand landmarks on this Mac, up to eight times per second while the mirror is visible. Adi’s Mirror discards those landmarks after evaluating the pose. **Settings → Snaps → Victory-sign shutter** controls the feature.
 
 ## Center Stage and lighting
 
@@ -80,7 +80,7 @@ A subtle flash marks each shutter press or gesture. Turn on the shutter sound fo
 
 ## If a save fails
 
-Adi Mirror displays the write error and holds the image for retry. Open **Settings → Snaps**, choose a writable destination or free space, then use **Retry Save**. Recovery JPEGs live in the app container's Application Support directory and are rediscovered after restart. If storage also prevents creating the recovery copy, the image remains in memory and ordinary Quit waits for you to save it. Keep the app running in that case. If filtering or encoding fails after the camera supplies a JPEG, the error identifies recovery of the original capture.
+Adi’s Mirror displays the write error and holds the image for retry. Open **Settings → Snaps**, choose a writable destination or free space, then use **Retry Save**. Recovery JPEGs live in the app container's Application Support directory and are rediscovered after restart. If storage also prevents creating the recovery copy, the image remains in memory and ordinary Quit waits for you to save it. Keep the app running in that case. If filtering or encoding fails after the camera supplies a JPEG, the error identifies recovery of the original capture.
 
 ## Login and privacy
 
@@ -124,6 +124,6 @@ The release was tested on a 16 GB MacBook Air M5. The image, storage, gesture, a
 
 ## Open source
 
-Adi Mirror is written in Swift using SwiftUI, AppKit, AVFoundation, Core Image, Vision and ServiceManagement. The MIT license lets you use, adapt and redistribute it with the included copyright and license notice. Bug reports and pull requests are welcome. If reporting a camera issue, include your macOS version, camera model and steps to reproduce. [License](LICENSE) · [Report an issue](https://github.com/adityacyberr/adi-mirror/issues)
+Adi’s Mirror is written in Swift using SwiftUI, AppKit, AVFoundation, Core Image, Vision and ServiceManagement. The MIT license lets you use, adapt and redistribute it with the included copyright and license notice. Bug reports and pull requests are welcome. If reporting a camera issue, include your macOS version, camera model and steps to reproduce. [License](LICENSE) · [Report an issue](https://github.com/adityacyberr/adis-mirror/issues)
 
 Created and maintained by **Aditya Cyber**. [adityacyber.in](https://adityacyber.in/) · [Connect on LinkedIn](https://www.linkedin.com/in/adityacyber/)
